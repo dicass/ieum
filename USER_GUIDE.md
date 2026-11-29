@@ -279,6 +279,8 @@ scopeDenied는 해당 기능의 권한이 필요하다는 뜻이다. 상태 요�
 
 클립보드와 창고는 clipboard 또는 shelf 뒤에 .status, .list, .select, .copy를 붙인다. 목록 진입과 listRevision 변경 때 최대 100개 목록을 읽고, id·kind·title·canCopy·count를 사용한다. .select와 .copy의 target은 항목 ID다. 선택이 사라지면 해제한다. 데스크톱 팝업에는 .open, .close, .toggle을 사용한다.
 
+화면 번역은 ocr.status의 actions에 translate가 있을 때 ocr.translate로 호출한다. target을 생략하면 이음의 번역 언어를 사용한다. ko, en, ja 같은 지원 언어 코드를 보내면 이번 호출에만 적용한다. operation.get으로 완료를 확인하고 ocr.copyTranslation의 target에 translationResultId를 넣어 이 Mac에서 번역문을 복사한다. 원문·번역문은 소켓에 보내지 않는다.
+
 OCR은 ocr.region, ocr.clipboard, ocr.file로 시작한다. ocr.cancel의 target은 진행 중인 작업 ID, ocr.copy의 target은 복사할 resultId다. 단순 캡처는 덱 플러그인, 영역 OCR은 이음이 담당한다. 한쪽 선택기가 떠 있는 동안 다른 쪽을 열지 않는다. 덱으로 복사한 결과는 현재 Mac 전용이다.
 
 잠자기 방지는 power.begin에 분 단위 value(1~1440 또는 무제한 0)를 주고 power.stop으로 수동 세션을 끝낸다. power.status의 active, manual, unlimited, remainingMinutes로 표시한다.
@@ -915,6 +917,13 @@ Finder에서 파일을 고른 자리에서 창고에 담거나 다른 Mac으로 
 복사할 수 없는 화면 속 문장도 글자 추출로 읽어 볼 수 있어요. 한국어와 영어를 이 Mac에서 처리해요.
 
 여는 곳: 글자 추출 / 메뉴바 우클릭 → 글자 추출
+
+#### 화면 영역을 번역하려면
+
+1. macOS 15 이상에서 글자 추출 → 화면 번역을 열고 번역할 언어를 고르세요. 처음에는 한국어예요. 화면 영역 번역 호출키를 펼쳐 추출과 다른 조합을 지정할 수 있어요.
+2. 호출키를 누르거나 ‘영역 선택해서 번역’을 누른 뒤 문장을 드래그하세요. 원문과 번역문이 팝업에 나타나요. 언어를 바꾸면 같은 원문을 다시 번역하고 다음 호출에도 그 언어를 써요.
+3. 이미지 파일이나 클립보드에서 글자를 추출했다면 결과 칸의 ‘이 글자 번역’을 누르세요. 번역문은 ‘번역문 복사’를 누를 때 클립보드에 들어가요.
+4. Apple 번역이 이 Mac에서 처리해요. 필요한 언어를 처음 사용할 때 macOS가 다운로드 여부를 물을 수 있어요. Esc로 영역 선택을 취소하거나 팝업을 닫을 수 있어요.
 
 #### 화면에서 필요한 부분만 읽기
 
