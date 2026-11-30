@@ -10,7 +10,8 @@
 | --- | --- | --- |
 | 1-3 OCR 짧게 | `{"command":"ocr.region","copyOriginal":true}` | 화면에서 글자를 읽고 원문을 현재 Mac에 복사한다. |
 | 1-3 OCR 길게 | `{"command":"ocr.translate","source":"region","copyOriginal":true}` | 같은 작업에서 인식한 원문을 보관·복사하고 같은 문자열을 번역한다. |
-| 2-3 번역 짧게 | `{"command":"ocr.translate","source":"clipboardText"}` | 호출 시점의 클립보드 글을 한 번 읽는다. 글이 없으면 입력을 기다린다. |
+| 2-3 번역 짧게 | `{"command":"ocr.translate","source":"clipboard"}` | 지원 여부를 확인하고 호출한다. 복사한 로컬 파일, 텍스트, PDF 또는 이미지의 내용을 번역한다. 비어 있으면 입력을 기다린다. |
+| 기존 2-3 번역 짧게 | `{"command":"ocr.translate","source":"clipboardText"}` | 기존 버튼을 그대로 사용할 수 있다. `clipboard`가 지원되는 빌드에서는 이 명령도 텍스트·이미지·파일을 자동으로 읽는다. |
 | 2-3 번역 길게 | `{"command":"ocr.translate","source":"manual"}` | 빈 입력창을 열고 입력란에 포커스를 둔다. 입력·붙여넣기·수정 후 번역을 누른다. |
 | 이전 OCR 결과 번역 | `{"command":"ocr.translate","source":"ocrResult","sourceResultId":"<resultId>","target":"ja"}` | 현재 세션의 마지막 OCR 원문을 일본어로 번역한다. 편집칸의 수정이나 클립보드 변경은 원문에 영향을 주지 않는다. |
 | 표시된 번역문 복사 | `{"command":"ocr.copyTranslation","target":"<translationResultId>"}` | 표시된 결과 ID가 일치하면 번역문을 현재 Mac에 복사한다. |
@@ -47,7 +48,9 @@ const line = JSON.stringify({
 | 번역 실패 | `operation` → `{"operationId":"A","phase":"failed","code":"translationFailed","originalCopy":"copied","resultId":"A"}` |
 | 원문 복사 실패 후 번역 성공 | `operation` → `{"operationId":"A","phase":"completed","code":"translatedOriginalCopyFailed","originalCopy":"failed","resultId":"A","translationResultId":"A"}` |
 
-클립보드 입력은 `readingInput`에서 읽고 글이 있으면 `processing`으로 이동한다. 빈 값·이미지·공백이면 `{"phase":"waitingInput","code":"noClipboardText"}`, 읽기 전에 내용이 바뀌면 `code:"clipboardChanged"`다. 보호된 내용·용량 초과·읽기 실패는 각각 `protectedClipboard`, `tooLarge`, `readFailed`와 함께 빈 입력창을 연다. 직접 입력은 `waitingInput`에서 시작한다. 이때 `states.ocr.needsInput`과 `canCancel`은 모두 참이다. 사용자가 번역을 누르면 **같은 A**가 `processing`으로 이동한다.
+`clipboard` 지원은 `translationSources`에 해당 값이 있는지 확인한다. 새 빌드는 기존 `clipboardText` 버튼에도 자동 판별을 적용한다. `clipboard`를 광고하지 않는 구버전에서는 `clipboardText`로 글만 번역할 수 있다. Finder 파일은 경로 텍스트 대신 파일 내용을 읽는다. 이미지와 스캔 PDF는 `recognizing`, 문서 읽기는 `readingInput`, 구간 번역은 `processing`으로 표시된다. 같은 작업 ID가 여러 구간을 거칠 수 있다. 파일·페이지·입력 용량에 고정 상한을 적용하지 않는다. 실패 시 `failed`와 `readFailed`, `unsupportedFile`, `protectedDocument`, `recognitionFailed`, `noText`, `translationFailed` 중 해당 코드를 반환한다. 부분 번역은 팝업에서만 볼 수 있고 성공한 최종 결과만 복사 ID를 받는다.
+
+기존 `clipboardText` 입력은 `readingInput`에서 읽고 글이 있으면 `processing`으로 이동한다. 빈 값·공백이면 `{"phase":"waitingInput","code":"noClipboardText"}`, 읽기 전에 내용이 바뀌면 `code:"clipboardChanged"`다. 보호된 내용은 `protectedClipboard`와 함께 빈 입력창을 연다. 이 기존 호출은 클립보드 자체를 읽지 못하면 기존처럼 `waitingInput/readFailed`와 함께 직접 입력을 안내한다. 직접 입력은 `waitingInput`에서 시작한다. 이때 `states.ocr.needsInput`과 `canCancel`은 모두 참이다. 사용자가 번역을 누르면 **같은 A**가 `processing`으로 이동한다.
 
 OCR 짧게 누르기에서 복사가 성공하면 `completed/recognizedAndCopied`, 실패하면 `failed/recognizedCopyFailed`다. 둘 다 OCR이 성공했다면 `resultId`로 원문을 다시 사용할 수 있다. `originalCopy`는 명시적으로 요청한 복사의 결과다. `copied`는 해당 시점 복사 성공을 뜻한다. 사용자가 나중에 바꾼 클립보드는 복원하지 않는다. 번역문 복사는 `states.ocr.actions`에 `copyTranslation`이 있고 `states.ocr.translationResultId`가 있을 때 해당 ID를 대상으로 호출한다. 복사 성공 응답의 코드는 `copied`다.
 
