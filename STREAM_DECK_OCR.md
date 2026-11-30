@@ -55,6 +55,7 @@ OCR 짧게 누르기에서 복사가 성공하면 `completed/recognizedAndCopied
 
 - 취소 버튼은 `states.ocr.canCancel`일 때만 활성화한다. `{"command":"ocr.cancel","target":"A"}`에 돌아오는 `code:"cancelRequested"`는 취소 명령의 접수다. 원래 작업 A를 다시 조회해 `phase:"cancelled"`를 확인한다. 선택 도구가 종료되는 동안 `cancelRequested`에 머무를 수 있다. 인식 중 취소하면 `originalCopy` 필드가 없다. 원문 복사 단계에서 쓰기 전에 취소하면 `originalCopy:"cancelled"`, 복사 완료 뒤 취소하면 `"copied"`가 남는다.
 - 결과 ID는 원래 작업의 UUID다. 상태의 `resultId`는 현재 보관한 OCR 원문, `translationResultId`는 현재 표시된 번역문이다. 후속 OCR이나 원문 비우기, 팝업 닫기, 재번역, 앱 재시작 후에는 상태를 다시 읽는다. 지난 기록의 ID가 현재 결과를 보장하지 않는다. 원문과 번역문 본문은 OCR 응답과 작업 로그에 담지 않는다.
+- 번역창에서 완료·오류 후 ‘초기화’를 누르면 새 직접 입력 작업을 시작한다. 기존 번역문 복사 ID는 만료되고 OCR 원문 ID와 클립보드는 유지된다. 이력 열람·삭제는 현재 작업과 독립적이며, 이전 번역을 열람해도 그 복사 ID가 다시 유효해지지 않는다. 번역 이력은 로컬 UI에서만 조회한다.
 - `staleOperation`은 지정한 결과·작업이 현재 대상과 다르다는 뜻이다. `sessionChanged`는 앱 재시작, `sessionRequired`는 결과 재사용 요청의 세션 누락이다. 지원하지 않는 입력·필드 조합은 `invalidSource`, 잘못된 언어 형식은 `invalidTarget`, 지원하지 않는 언어는 `unsupportedLanguage`다. 연결 승인·기능 권한·앱 기능을 각각 확인할 오류는 `pairingRequired`, `scopeDenied`, `disabled`다.
 - 소켓 응답을 잃으면 같은 세션의 `operation.get(target:A)`로 복구한다. 동일 UUID와 동일 인자를 재전송하면 최초 접수 응답을 돌려준다. 다른 인자로 재사용하면 `idConflict`다. `ok:true`인 조회에서도 작업 자체는 `failed`일 수 있으므로 `operation.phase/code`를 읽는다. `states.ocr.lastResult`는 최근 종료 작업이다. `unknownOperation`은 결과 미확인이므로 OCR·복사를 자동으로 다시 실행하지 않는다.
 - 이음 재시작 시 작업과 결과 ID는 만료된다. 기존 페어링·재연결 키 흐름을 사용해 새 세션의 상태를 읽는다. 화면 선택 실패는 `permissionDenied` 또는 `recognitionFailed`, 읽을 글이 없으면 `noText`다. 진행 중인 작업에 대한 중복 실행은 `busy`다.
