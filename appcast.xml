@@ -4,29 +4,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.51</title>
-            <pubDate>Tue, 01 Dec 2026 08:00:09 +0900</pubDate>
+            <title>0.11.52</title>
+            <pubDate>Tue, 01 Dec 2026 10:50:14 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>125</sparkle:version>
-            <sparkle:shortVersionString>0.11.51</sparkle:shortVersionString>
+            <sparkle:version>126</sparkle:version>
+            <sparkle:shortVersionString>0.11.52</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.51 · 목록에서 사라진 MacBook 내장 화면을 다시 켜세요
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.52 · 모니터 조합마다 밝기와 음량을 기억합니다
 
-덮개를 열었는데 내장 화면이 비활성 상태라면 디스플레이 관리에서 ‘화면 다시 켜기’를 누르세요. 외장 모니터가 연결되어 있고 ‘내장 화면 자동 끄기’가 꺼져 있어도 복구를 요청할 수 있습니다.
+같은 모니터 구성으로 돌아오면 이 Mac에서 저장한 밝기와 모니터 음량을 복원합니다. MacBook에서는 마지막 유선 외장을 분리한 뒤 내장 화면이 다시 켜지는 경로를 보강했습니다.
 
-내장 화면 복구
-· 이음에 끄기 기록이 없어도 macOS가 식별한 내장 패널에 다시 연결을 요청합니다. 이때 이음은 외장 모니터의 배치 설정을 변경하지 않습니다.
-· 덮개를 연 상태에서 마지막 유선 외장을 분리하면 내장 화면 복구를 시도합니다. 덮개가 닫혀 있거나 내장 패널을 확인할 수 없으면 안내를 표시합니다.
+연결 조합별 설정
+· 외장 모니터의 조합과 내장 화면의 활성 여부에 따라 밝기·모니터 음량·소프트웨어 어둡기를 따로 기억합니다. 처음 보는 조합에는 같은 화면에서 마지막으로 사용한 값을 사용합니다.
+· 배치를 저장하면 해당 조합의 위치와 해상도를 기억합니다. 기존 배치와 화면별 밝기 기록도 이어서 사용합니다.
 
-화면 연결 변경
-· 화면을 끄기 직전에 대상과 남은 화면을 다시 확인합니다. 마지막 다른 화면이 사라지거나 대상이 미러링으로 바뀌면 끄기를 취소합니다.
-· 이음이 내장 화면을 끈 뒤 덮개를 닫고 앱을 종료해도 복구 도구가 덮개를 열 때까지 기다립니다. 앱을 다시 실행한 뒤에도 복구를 재시도할 수 있습니다.
+MacBook 내장 화면
+· 덮개가 열린 상태에서 내장 화면을 끄기 직전에 사용할 수 있는 유선 외장 화면을 다시 확인합니다. 내장만 남으면 현재 양수 밝기를 유지하거나, 화면이 0으로 어두우면 밝기 복원을 시도합니다.
+· 이음이 내장을 끈 뒤 앱이 종료돼도 복구 도구가 마지막 유선 외장의 분리를 감지하면 내장 화면 다시 켜기를 시도합니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.51/Ieum-0.11.51.dmg" length="10282641" type="application/octet-stream" sparkle:edSignature="Lut74a+fAdZnCBEgzlbZz/Mc6TUTuOhzmoPr7ciaFfMCQcmL272WHhw3cu5IzGhjnBVwOmMQcjZnZlYFAErzDQ=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.52/Ieum-0.11.52.dmg" length="10335089" type="application/octet-stream" sparkle:edSignature="1516tZlFW0toHqhGJMSRfY63tZDNezAGxgY9QGAtGDnj8omcqpUNP5FhytkUEZiuSLvMvdeXISYljQGEovlwCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xs0CEV0iDnfwBCkrfXj/ME1jjZKVI4YXOR7tMgxm0Cf8GbW6kbq/DzFEnwEjI9AHr13HSmuvyfK+JmbapimjDg==
-length: 2441
+edSignature: rwBvsJR2G+nlek59jkIGZdrBtZyR462iNbbt9XNRp6x1tIdViQJw6vv18AXwxM+qF1KXeeAUiZuRD5KU8z97AA==
+length: 2447
 -->
