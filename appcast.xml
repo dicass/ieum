@@ -4,28 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.53</title>
-            <pubDate>Fri, 04 Dec 2026 14:45:52 +0900</pubDate>
+            <title>0.11.54</title>
+            <pubDate>Sat, 05 Dec 2026 01:26:53 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>127</sparkle:version>
-            <sparkle:shortVersionString>0.11.53</sparkle:shortVersionString>
+            <sparkle:version>128</sparkle:version>
+            <sparkle:shortVersionString>0.11.54</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.53 · MacBook 내장 화면 자동 끄기 개선
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.54 · 외장 모니터 분리 후 MacBook 내장 화면 복구 개선
 
-유선 외장 모니터를 연결한 채 잠자기에서 깨거나 밝기를 조정하는 동안 자동 끄기를 켰을 때, 이음이 내장 화면을 끌 수 있는지 다시 확인합니다.
+덮개가 열린 MacBook에서 마지막 유선 모니터를 분리하면, 이음이 내장 화면 복구를 요청하고 macOS에서 실제 내장 패널이 활성 상태인지 확인합니다.
 
-내장 화면 자동 끄기
-· 밝기 조정이나 내장 화면 해상도 시험이 진행 중이면 작업이 끝난 뒤 자동 끄기를 다시 확인합니다. 디스플레이 관리에서 내장 화면을 직접 다시 켜면 같은 외장 연결에서는 잠자기에서 깬 뒤에도 켜 둡니다.
-· 끄기를 확인하지 못해 화면을 복구했을 때, 같은 외장 모니터의 macOS 화면 번호만 바뀌면 끄기를 반복하지 않습니다.
+내장 화면 다시 켜기
+· 외장을 오래 연결했거나 잠자기를 거쳐 화면 번호가 바뀌어도, macOS가 제공하는 임시 화면을 구분하고 내장 패널의 복구를 재시도합니다.
 
-상태 확인과 재시도
-· 디스플레이 관리에서 화면 끄기를 요청한 상태와 macOS가 실제 연결 해제를 확인한 상태를 구분해 표시합니다. 끄기를 완료하지 못한 경우에는 안내를 확인하고 ‘자동 끄기 다시 시도’를 누를 수 있습니다.
+원격 연결 중 안내
+· 원격 앱의 가상 화면만 계속 활성 상태이면 이음이 화면 설정을 확인하도록 안내합니다. 원격 앱의 설정을 바꾼 뒤 이음에서 내장 화면을 직접 다시 켤 수 있습니다. 원격 연결이 끝나고 외장 화면을 다시 사용하다 케이블을 빼는 경우에도 복구를 시도합니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.53/Ieum-0.11.53.dmg" length="10352913" type="application/octet-stream" sparkle:edSignature="izbnqPtNI+Ca0/YVRaJ8A9OWYB47q4akr4zc+vd4N01ZSB/FyctElXUy/WGm6jF1c9bCEFwslABPnzLo/dB8BA=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.54/Ieum-0.11.54.dmg" length="10377267" type="application/octet-stream" sparkle:edSignature="ktWzztor3o1Ytw+sfkLfse72zK4MY6Wo0uSMocnJSZVXGDya5CLPASIkruZaBcrHhc2rgjq8X6QlR1RPtdLABQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ku5N4vwMpBPYXWgDUaT7UzssCvMvDlDF6yS9Yk9H35GVYbFJKJk/k6o1TdmeZmxDjZiIpZE2wR86nXIiFxtkBQ==
-length: 2280
+edSignature: rbM0r4BOIpGNGpjcJRPFD0DnctP49D2PKZxuT7L3wrbEo5JVvF5tHgZBlaghBfgZh8VTyf4kthxruv3uigcIBg==
+length: 2118
 -->
