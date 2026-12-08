@@ -4,28 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.55</title>
-            <pubDate>Tue, 08 Dec 2026 21:39:10 +0900</pubDate>
+            <title>0.11.56</title>
+            <pubDate>Tue, 08 Dec 2026 23:54:43 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>129</sparkle:version>
-            <sparkle:shortVersionString>0.11.55</sparkle:shortVersionString>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>0.11.56</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.55 · MacBook 내장 화면 다시 켜기 개선
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.56 · 성능개선
 
-외장 모니터를 분리한 뒤 내장 화면이 돌아오지 않으면 이음이 화면 정보를 새로 읽고 다시 켜기를 시도합니다.
+단축키 가져오기와 긴 클립보드 기록 검색이 빨라졌습니다. 파일을 연속으로 받을 때 수신 버퍼가 차지하는 메모리도 줄였습니다.
 
-복구 중 다시 켜기
-· 자동 복구 중에도 ‘다시 켜기’를 누르면 대기 중인 복구 도구에 요청이 전달됩니다. 연속으로 누른 요청은 한 번으로 합칩니다.
-
-내장 화면 상태 확인
-· 외장 분리 후 macOS가 임시 화면을 내장으로 표시해도 자동 복구와 ‘화면 다시 켜기’가 실제 패널을 찾습니다.
-· 이음과 복구 도구가 macOS의 온라인·활성 화면 목록에서 실제 내장 패널을 확인한 뒤 복구를 완료합니다. 확인이 엇갈리면 복구 기록을 유지합니다.
+글자 추출과 클립보드
+· JPEG 등 클립보드 이미지에서 글자를 추출할 수 있습니다. 여러 쪽짜리 TIFF 스캔은 글자 추출과 번역에서 모든 쪽을 차례로 읽습니다.
+· 다른 앱이 임시 또는 비공개로 표시한 클립보드 항목을 더 많은 형식에서 감지해 기록과 번역에서 제외합니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.55/Ieum-0.11.55.dmg" length="10382531" type="application/octet-stream" sparkle:edSignature="H4gb2F2X0w890bZxq8tc3PH39vK1uAC1XaQVZKrg8BIJH/H2Z28gcQnWPgjkGej7diXIbasMqtIn50OFMyaUDQ=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.56/Ieum-0.11.56.dmg" length="10388460" type="application/octet-stream" sparkle:edSignature="O7fOZX9efghPZ3ZYnsn9o+ASSa/IyPZG0AVs1J5qfLza1Xuj9Dij5AOFatA6wNaemz9LHFOnMeSOKF8LBYByAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LqnC9gnYncqfWHygxKf8az/f9x8mVRJEidiGjWEH8WNFX6U4LvM5aKvbLZVUVb+IJSRKF6l8ugBQ9ELhwxfkAg==
-length: 2045
+edSignature: fEgROrkUyIoWm8cK6Yggz7iyGE0evT/3w+a1B8j+6g3um0U5ZHQUsnlOojTrLHt1eZyr4X5hAKyuSBjI81y9Cg==
+length: 1820
 -->

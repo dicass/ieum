@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://github.com/dicass/ieum/releases/latest">최신 버전 다운로드</a> · <a href="USER_GUIDE.md">사용설명서</a> · <a href="CHANGELOG.md">변경 내역</a> · <a href="SUPPORT.md">문제 해결</a> · <a href="SECURITY.md">보안</a> · <a href="PRIVACY.md">개인정보</a></p>
 
-**최신 버전 0.11.55 · macOS 14 이상 · Apple Silicon**
+**최신 버전 0.11.56 · macOS 14 이상 · Apple Silicon**
 
 원격 Mac을 쓰면서 한영 전환이 헷갈리거나, 복사한 자료와 파일을 여러 Mac에서 이어 쓰고 싶을 때 이음을 사용해 보세요. 클립보드 보관, 단축키 안내, 글자 추출처럼 Mac 한 대에서도 쓸 수 있는 기능이 있습니다. 필요한 기능만 켜서 사용할 수 있어요.
 
@@ -42,7 +42,7 @@
 
 ## 처음 설치하기
 
-1. [최신 설치 파일 — Ieum-0.11.55.dmg](https://github.com/dicass/ieum/releases/download/v0.11.55/Ieum-0.11.55.dmg)을 받습니다.
+1. [최신 설치 파일 — Ieum-0.11.56.dmg](https://github.com/dicass/ieum/releases/download/v0.11.56/Ieum-0.11.56.dmg)을 받습니다.
 2. DMG를 열고 이음 아이콘을 **Applications** 폴더로 끌어다 놓습니다.
 3. 복사가 끝나면 **응용 프로그램** 폴더에서 이음을 실행합니다.
 4. 사용할 기능을 켜고, 그 기능에 필요한 권한을 허용합니다.
@@ -86,13 +86,12 @@ VPN을 사용한다면 VPN 연결도 먼저 확인해 주세요. 파일 전송�
 
 ## 이번 버전에서 달라진 점
 
-외장 모니터를 분리한 뒤 내장 화면이 돌아오지 않으면 이음이 화면 정보를 새로 읽고 다시 켜기를 시도합니다.
+단축키 가져오기와 긴 클립보드 기록 검색이 빨라졌습니다. 파일을 연속으로 받을 때 수신 버퍼가 차지하는 메모리도 줄였습니다.
 
-- 자동 복구 중에도 ‘다시 켜기’를 누르면 대기 중인 복구 도구에 요청이 전달됩니다. 연속으로 누른 요청은 한 번으로 합칩니다.
-- 외장 분리 후 macOS가 임시 화면을 내장으로 표시해도 자동 복구와 ‘화면 다시 켜기’가 실제 패널을 찾습니다.
-- 이음과 복구 도구가 macOS의 온라인·활성 화면 목록에서 실제 내장 패널을 확인한 뒤 복구를 완료합니다. 확인이 엇갈리면 복구 기록을 유지합니다.
+- JPEG 등 클립보드 이미지에서 글자를 추출할 수 있습니다. 여러 쪽짜리 TIFF 스캔은 글자 추출과 번역에서 모든 쪽을 차례로 읽습니다.
+- 다른 앱이 임시 또는 비공개로 표시한 클립보드 항목을 더 많은 형식에서 감지해 기록과 번역에서 제외합니다.
 
-[전체 변경 내역](CHANGELOG.md) · [이번 릴리스](https://github.com/dicass/ieum/releases/tag/v0.11.55)
+[전체 변경 내역](CHANGELOG.md) · [이번 릴리스](https://github.com/dicass/ieum/releases/tag/v0.11.56)
 
 ## 도움이 필요할 때
 
