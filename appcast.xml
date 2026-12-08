@@ -4,27 +4,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.54</title>
-            <pubDate>Sat, 05 Dec 2026 01:26:53 +0900</pubDate>
+            <title>0.11.55</title>
+            <pubDate>Tue, 08 Dec 2026 21:39:10 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>0.11.54</sparkle:shortVersionString>
+            <sparkle:version>129</sparkle:version>
+            <sparkle:shortVersionString>0.11.55</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.54 · 외장 모니터 분리 후 MacBook 내장 화면 복구 개선
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.55 · MacBook 내장 화면 다시 켜기 개선
 
-덮개가 열린 MacBook에서 마지막 유선 모니터를 분리하면, 이음이 내장 화면 복구를 요청하고 macOS에서 실제 내장 패널이 활성 상태인지 확인합니다.
+외장 모니터를 분리한 뒤 내장 화면이 돌아오지 않으면 이음이 화면 정보를 새로 읽고 다시 켜기를 시도합니다.
 
-내장 화면 다시 켜기
-· 외장을 오래 연결했거나 잠자기를 거쳐 화면 번호가 바뀌어도, macOS가 제공하는 임시 화면을 구분하고 내장 패널의 복구를 재시도합니다.
+복구 중 다시 켜기
+· 자동 복구 중에도 ‘다시 켜기’를 누르면 대기 중인 복구 도구에 요청이 전달됩니다. 연속으로 누른 요청은 한 번으로 합칩니다.
 
-원격 연결 중 안내
-· 원격 앱의 가상 화면만 계속 활성 상태이면 이음이 화면 설정을 확인하도록 안내합니다. 원격 앱의 설정을 바꾼 뒤 이음에서 내장 화면을 직접 다시 켤 수 있습니다. 원격 연결이 끝나고 외장 화면을 다시 사용하다 케이블을 빼는 경우에도 복구를 시도합니다.
+내장 화면 상태 확인
+· 외장 분리 후 macOS가 임시 화면을 내장으로 표시해도 자동 복구와 ‘화면 다시 켜기’가 실제 패널을 찾습니다.
+· 이음과 복구 도구가 macOS의 온라인·활성 화면 목록에서 실제 내장 패널을 확인한 뒤 복구를 완료합니다. 확인이 엇갈리면 복구 기록을 유지합니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.54/Ieum-0.11.54.dmg" length="10377267" type="application/octet-stream" sparkle:edSignature="ktWzztor3o1Ytw+sfkLfse72zK4MY6Wo0uSMocnJSZVXGDya5CLPASIkruZaBcrHhc2rgjq8X6QlR1RPtdLABQ=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.55/Ieum-0.11.55.dmg" length="10382531" type="application/octet-stream" sparkle:edSignature="H4gb2F2X0w890bZxq8tc3PH39vK1uAC1XaQVZKrg8BIJH/H2Z28gcQnWPgjkGej7diXIbasMqtIn50OFMyaUDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rbM0r4BOIpGNGpjcJRPFD0DnctP49D2PKZxuT7L3wrbEo5JVvF5tHgZBlaghBfgZh8VTyf4kthxruv3uigcIBg==
-length: 2118
+edSignature: LqnC9gnYncqfWHygxKf8az/f9x8mVRJEidiGjWEH8WNFX6U4LvM5aKvbLZVUVb+IJSRKF6l8ugBQ9ELhwxfkAg==
+length: 2045
 -->
