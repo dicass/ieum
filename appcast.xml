@@ -4,25 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.56</title>
-            <pubDate>Tue, 08 Dec 2026 23:54:43 +0900</pubDate>
+            <title>0.11.57</title>
+            <pubDate>Wed, 09 Dec 2026 10:55:07 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>130</sparkle:version>
-            <sparkle:shortVersionString>0.11.56</sparkle:shortVersionString>
+            <sparkle:version>131</sparkle:version>
+            <sparkle:shortVersionString>0.11.57</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.56 · 성능개선
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.57 · 재실행 시 파일 전송 창 표시 수정
 
-단축키 가져오기와 긴 클립보드 기록 검색이 빨라졌습니다. 파일을 연속으로 받을 때 수신 버퍼가 차지하는 메모리도 줄였습니다.
+이음을 다시 열 때 이전 전송 때문에 파일 전송 창이 자동으로 뜨던 문제를 수정했습니다.
 
-글자 추출과 클립보드
-· JPEG 등 클립보드 이미지에서 글자를 추출할 수 있습니다. 여러 쪽짜리 TIFF 스캔은 글자 추출과 번역에서 모든 쪽을 차례로 읽습니다.
-· 다른 앱이 임시 또는 비공개로 표시한 클립보드 항목을 더 많은 형식에서 감지해 기록과 번역에서 제외합니다.
+파일 전송
+· 실패·일시정지·연결 대기 중이던 파일은 전송 목록에 남아 있어 직접 창을 열어 확인하거나 다시 보낼 수 있습니다.
+· 자동 동기화가 이미 보낸 파일을 확인할 때는 창이 열리지 않습니다. 새 파일을 보내거나 받을 때는 진행 창이 열립니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.56/Ieum-0.11.56.dmg" length="10388460" type="application/octet-stream" sparkle:edSignature="O7fOZX9efghPZ3ZYnsn9o+ASSa/IyPZG0AVs1J5qfLza1Xuj9Dij5AOFatA6wNaemz9LHFOnMeSOKF8LBYByAA=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.57/Ieum-0.11.57.dmg" length="10387840" type="application/octet-stream" sparkle:edSignature="+BBueBLSnnPmYlD0ZyYyemAXZY7C6lWsO66ZCxrkBxO9vCU4DsNUIqeJPPTTCbMHMlsEusRYSMH1eAMHUF5yCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fEgROrkUyIoWm8cK6Yggz7iyGE0evT/3w+a1B8j+6g3um0U5ZHQUsnlOojTrLHt1eZyr4X5hAKyuSBjI81y9Cg==
-length: 1820
+edSignature: FTADbrdjFLWqy0JMNF7pikSPn8NV9iaXryn+4aUjepjYf62vIoFKdvO8+Wz0k0vnr4n2tQXxQVvNY4LmjCiOBA==
+length: 1776
 -->
