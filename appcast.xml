@@ -4,25 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.57</title>
-            <pubDate>Wed, 09 Dec 2026 10:55:07 +0900</pubDate>
+            <title>0.11.58</title>
+            <pubDate>Fri, 11 Dec 2026 18:16:51 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>131</sparkle:version>
-            <sparkle:shortVersionString>0.11.57</sparkle:shortVersionString>
+            <sparkle:version>132</sparkle:version>
+            <sparkle:shortVersionString>0.11.58</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.57 · 재실행 시 파일 전송 창 표시 수정
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.58 · MacBook 내장 화면 복구 개선
 
-이음을 다시 열 때 이전 전송 때문에 파일 전송 창이 자동으로 뜨던 문제를 수정했습니다.
+내장 화면을 다시 켤 때 이음의 복구 도구가 종료될 수 있던 문제를 수정했습니다.
 
-파일 전송
-· 실패·일시정지·연결 대기 중이던 파일은 전송 목록에 남아 있어 직접 창을 열어 확인하거나 다시 보낼 수 있습니다.
-· 자동 동기화가 이미 보낸 파일을 확인할 때는 창이 열리지 않습니다. 새 파일을 보내거나 받을 때는 진행 창이 열립니다.
+내장 화면
+· 복구 도구가 새로 시작되면 macOS의 화면 목록을 먼저 확인한 뒤 내장 화면을 찾습니다.
+· 기존 복구 도구가 종료된 뒤 같은 외장 모니터를 연결한 채 내장 화면을 다른 방법으로 다시 켜면, 이음이 곧바로 다시 끄지 않습니다. 외장을 모두 분리했다가 연결하면 자동 끄기 설정을 다시 적용합니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.57/Ieum-0.11.57.dmg" length="10387840" type="application/octet-stream" sparkle:edSignature="+BBueBLSnnPmYlD0ZyYyemAXZY7C6lWsO66ZCxrkBxO9vCU4DsNUIqeJPPTTCbMHMlsEusRYSMH1eAMHUF5yCg=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.58/Ieum-0.11.58.dmg" length="10384937" type="application/octet-stream" sparkle:edSignature="Wb0+uuX5Y+DUwA1dta0CRFgBuMSAJ6Qvn3Pv9fOHpVYiGB9pJBMUN+5CayIi+RAcKYYg7OuJDtVbuSdaLG42AA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FTADbrdjFLWqy0JMNF7pikSPn8NV9iaXryn+4aUjepjYf62vIoFKdvO8+Wz0k0vnr4n2tQXxQVvNY4LmjCiOBA==
-length: 1776
+edSignature: 2nTvP7INSFSCiK5kON4TVe+esJIh6G6zm20zeBbJ912uSAB9PKi7dM/7AXenXTdQVkAwPbFhZf42/WI9VldOAg==
+length: 1827
 -->

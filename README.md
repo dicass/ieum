@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://github.com/dicass/ieum/releases/latest">최신 버전 다운로드</a> · <a href="USER_GUIDE.md">사용설명서</a> · <a href="CHANGELOG.md">변경 내역</a> · <a href="SUPPORT.md">문제 해결</a> · <a href="SECURITY.md">보안</a> · <a href="PRIVACY.md">개인정보</a></p>
 
-**최신 버전 0.11.57 · macOS 14 이상 · Apple Silicon**
+**최신 버전 0.11.58 · macOS 14 이상 · Apple Silicon**
 
 원격 Mac을 쓰면서 한영 전환이 헷갈리거나, 복사한 자료와 파일을 여러 Mac에서 이어 쓰고 싶을 때 이음을 사용해 보세요. 클립보드 보관, 단축키 안내, 글자 추출처럼 Mac 한 대에서도 쓸 수 있는 기능이 있습니다. 필요한 기능만 켜서 사용할 수 있어요.
 
@@ -42,7 +42,7 @@
 
 ## 처음 설치하기
 
-1. [최신 설치 파일 — Ieum-0.11.57.dmg](https://github.com/dicass/ieum/releases/download/v0.11.57/Ieum-0.11.57.dmg)을 받습니다.
+1. [최신 설치 파일 — Ieum-0.11.58.dmg](https://github.com/dicass/ieum/releases/download/v0.11.58/Ieum-0.11.58.dmg)을 받습니다.
 2. DMG를 열고 이음 아이콘을 **Applications** 폴더로 끌어다 놓습니다.
 3. 복사가 끝나면 **응용 프로그램** 폴더에서 이음을 실행합니다.
 4. 사용할 기능을 켜고, 그 기능에 필요한 권한을 허용합니다.
@@ -86,12 +86,12 @@ VPN을 사용한다면 VPN 연결도 먼저 확인해 주세요. 파일 전송�
 
 ## 이번 버전에서 달라진 점
 
-이음을 다시 열 때 이전 전송 때문에 파일 전송 창이 자동으로 뜨던 문제를 수정했습니다.
+내장 화면을 다시 켤 때 이음의 복구 도구가 종료될 수 있던 문제를 수정했습니다.
 
-- 실패·일시정지·연결 대기 중이던 파일은 전송 목록에 남아 있어 직접 창을 열어 확인하거나 다시 보낼 수 있습니다.
-- 자동 동기화가 이미 보낸 파일을 확인할 때는 창이 열리지 않습니다. 새 파일을 보내거나 받을 때는 진행 창이 열립니다.
+- 복구 도구가 새로 시작되면 macOS의 화면 목록을 먼저 확인한 뒤 내장 화면을 찾습니다.
+- 기존 복구 도구가 종료된 뒤 같은 외장 모니터를 연결한 채 내장 화면을 다른 방법으로 다시 켜면, 이음이 곧바로 다시 끄지 않습니다. 외장을 모두 분리했다가 연결하면 자동 끄기 설정을 다시 적용합니다.
 
-[전체 변경 내역](CHANGELOG.md) · [이번 릴리스](https://github.com/dicass/ieum/releases/tag/v0.11.57)
+[전체 변경 내역](CHANGELOG.md) · [이번 릴리스](https://github.com/dicass/ieum/releases/tag/v0.11.58)
 
 ## 도움이 필요할 때
 
