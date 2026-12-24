@@ -4,29 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ieum</title>
         <item>
-            <title>0.11.60</title>
-            <pubDate>Tue, 22 Dec 2026 23:35:26 +0900</pubDate>
+            <title>0.11.61</title>
+            <pubDate>Thu, 24 Dec 2026 20:37:06 +0900</pubDate>
             <link>https://github.com/dicass/ieum</link>
-            <sparkle:version>134</sparkle:version>
-            <sparkle:shortVersionString>0.11.60</sparkle:shortVersionString>
+            <sparkle:version>135</sparkle:version>
+            <sparkle:shortVersionString>0.11.61</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[이음 0.11.60 · 모니터 깨움 복구와 원격 시스템 단축키
+            <description sparkle:format="plain-text"><![CDATA[이음 0.11.61 · 외장 모니터 연결 시 내장 화면 자동 끄기 지연 개선
 
-외장 모니터가 늦게 깨어나도 디스플레이 설정을 다시 확인합니다. 원격 우선에서는 앱 전환과 Spotlight 단축키도 상대 Mac으로 보낼 수 있습니다.
+유선 외장 모니터를 연결하면 이음 창을 열거나 버튼을 다시 누르지 않아도 내장 화면 자동 끄기를 더 빨리 확인합니다.
 
 디스플레이 관리
-· 외장 모니터가 실제로 준비되면 이음 창을 열지 않아도 내장 화면 자동 끄기를 다시 확인합니다. 외장이 잠든 채 케이블을 뽑으면 내장 화면 복구를 요청합니다.
-· 같은 모니터 조합이 다시 깨어났을 때 저장한 밝기·음량과 배치를 확인합니다.
-
-원격 입력
-· 한영 전환 → 앱별 원격 규칙 → 단축키 처리에서 ‘원격 우선’을 선택하면 ⌘Tab·⌘⇧Tab과 ⌘Space를 상대 Mac으로 보냅니다. 조합별 예외는 같은 화면에서 지정하세요.
-· 원격 창을 벗어나거나 연결이 끊기면 로컬 키 처리로 돌아갑니다. macOS가 단축키 우선 감지를 허용하지 않으면 현재 상태에 표시하고 기존 전달 방식을 사용합니다.
+· 연결 알림이 연달아 와도 첫 알림부터 자동 끄기 조건을 확인합니다. macOS의 화면 목록이 늦게 갱신될 때도 유선 외장이 깨어 있는지 다시 확인합니다.
+· 덮개가 열린 MacBook에서 화면이 깨어날 때 내장 화면 복구가 이미 진행 중이면, 복구 도구가 대기 중인 화면 정보를 바로 다시 확인하도록 요청합니다.
 ]]></description>
-            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.60/Ieum-0.11.60.dmg" length="10418973" type="application/octet-stream" sparkle:edSignature="whDKE8ZngPYf+Zc2LDbr8gBWlcNd+4xKJnuzonHPWZtOq7LMzycL7kWLaxubGcO1Kmsw48T0vVEloDcvhmpBAw=="></enclosure>
+            <enclosure url="https://github.com/dicass/ieum/releases/download/v0.11.61/Ieum-0.11.61.dmg" length="10423020" type="application/octet-stream" sparkle:edSignature="uNpQQ4csJImOxxTp4h1dMfKF5rHZPI8DFl2i5YAQI5tzp9R9ovVKqYEFAejsUShkdHXePg1EGwZgY0G2vGfLCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pyW7iqp1cjVykTvaAE3sWNB1QNrVaTUEF+CHRLyB8QNIVFB3Bm7BJ1qBH16MLlClyhnlaTF8GUza5NXVt1wHCw==
-length: 2330
+edSignature: U+XzbtHvKGlXQK8+hhegZB3KWOmGrP2K8aG1o5v4LSU17AV2xeA6mPONL6kz6RdG5+wf0hpvmEE0JaL8mJ7vDQ==
+length: 1931
 -->
